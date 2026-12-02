@@ -9,48 +9,50 @@
   .dark-grey { fill: #5a5960; }
   .soft-purple { fill: #9897e7; }
   .soft-red { fill: #f1958d; }
-  /* 40 frames: each one is shown for 1/40th of the loop, then hidden */
-  .f { opacity: 0; animation: play 4.80s step-end infinite; }
+  /* Animation speed: change --frame to speed up or slow down the whole loop.
+     40 frames x --frame = one loop (0.2s per frame = an 8-second loop). */
+  svg { --frame: 0.8s; }
+  .f { opacity: 0; animation: play calc(var(--frame) * 40) step-end infinite; }
   @keyframes play { 0% { opacity: 1; } 2.500% { opacity: 0; } }
-  .f1 { animation-delay: 0.12s; }
-  .f2 { animation-delay: 0.24s; }
-  .f3 { animation-delay: 0.36s; }
-  .f4 { animation-delay: 0.48s; }
-  .f5 { animation-delay: 0.60s; }
-  .f6 { animation-delay: 0.72s; }
-  .f7 { animation-delay: 0.84s; }
-  .f8 { animation-delay: 0.96s; }
-  .f9 { animation-delay: 1.08s; }
-  .f10 { animation-delay: 1.20s; }
-  .f11 { animation-delay: 1.32s; }
-  .f12 { animation-delay: 1.44s; }
-  .f13 { animation-delay: 1.56s; }
-  .f14 { animation-delay: 1.68s; }
-  .f15 { animation-delay: 1.80s; }
-  .f16 { animation-delay: 1.92s; }
-  .f17 { animation-delay: 2.04s; }
-  .f18 { animation-delay: 2.16s; }
-  .f19 { animation-delay: 2.28s; }
-  .f20 { animation-delay: 2.40s; }
-  .f21 { animation-delay: 2.52s; }
-  .f22 { animation-delay: 2.64s; }
-  .f23 { animation-delay: 2.76s; }
-  .f24 { animation-delay: 2.88s; }
-  .f25 { animation-delay: 3.00s; }
-  .f26 { animation-delay: 3.12s; }
-  .f27 { animation-delay: 3.24s; }
-  .f28 { animation-delay: 3.36s; }
-  .f29 { animation-delay: 3.48s; }
-  .f30 { animation-delay: 3.60s; }
-  .f31 { animation-delay: 3.72s; }
-  .f32 { animation-delay: 3.84s; }
-  .f33 { animation-delay: 3.96s; }
-  .f34 { animation-delay: 4.08s; }
-  .f35 { animation-delay: 4.20s; }
-  .f36 { animation-delay: 4.32s; }
-  .f37 { animation-delay: 4.44s; }
-  .f38 { animation-delay: 4.56s; }
-  .f39 { animation-delay: 4.68s; }
+  .f1 { animation-delay: calc(var(--frame) * 1); }
+  .f2 { animation-delay: calc(var(--frame) * 2); }
+  .f3 { animation-delay: calc(var(--frame) * 3); }
+  .f4 { animation-delay: calc(var(--frame) * 4); }
+  .f5 { animation-delay: calc(var(--frame) * 5); }
+  .f6 { animation-delay: calc(var(--frame) * 6); }
+  .f7 { animation-delay: calc(var(--frame) * 7); }
+  .f8 { animation-delay: calc(var(--frame) * 8); }
+  .f9 { animation-delay: calc(var(--frame) * 9); }
+  .f10 { animation-delay: calc(var(--frame) * 10); }
+  .f11 { animation-delay: calc(var(--frame) * 11); }
+  .f12 { animation-delay: calc(var(--frame) * 12); }
+  .f13 { animation-delay: calc(var(--frame) * 13); }
+  .f14 { animation-delay: calc(var(--frame) * 14); }
+  .f15 { animation-delay: calc(var(--frame) * 15); }
+  .f16 { animation-delay: calc(var(--frame) * 16); }
+  .f17 { animation-delay: calc(var(--frame) * 17); }
+  .f18 { animation-delay: calc(var(--frame) * 18); }
+  .f19 { animation-delay: calc(var(--frame) * 19); }
+  .f20 { animation-delay: calc(var(--frame) * 20); }
+  .f21 { animation-delay: calc(var(--frame) * 21); }
+  .f22 { animation-delay: calc(var(--frame) * 22); }
+  .f23 { animation-delay: calc(var(--frame) * 23); }
+  .f24 { animation-delay: calc(var(--frame) * 24); }
+  .f25 { animation-delay: calc(var(--frame) * 25); }
+  .f26 { animation-delay: calc(var(--frame) * 26); }
+  .f27 { animation-delay: calc(var(--frame) * 27); }
+  .f28 { animation-delay: calc(var(--frame) * 28); }
+  .f29 { animation-delay: calc(var(--frame) * 29); }
+  .f30 { animation-delay: calc(var(--frame) * 30); }
+  .f31 { animation-delay: calc(var(--frame) * 31); }
+  .f32 { animation-delay: calc(var(--frame) * 32); }
+  .f33 { animation-delay: calc(var(--frame) * 33); }
+  .f34 { animation-delay: calc(var(--frame) * 34); }
+  .f35 { animation-delay: calc(var(--frame) * 35); }
+  .f36 { animation-delay: calc(var(--frame) * 36); }
+  .f37 { animation-delay: calc(var(--frame) * 37); }
+  .f38 { animation-delay: calc(var(--frame) * 38); }
+  .f39 { animation-delay: calc(var(--frame) * 39); }
   @media (prefers-reduced-motion: reduce) {
     .f { animation: none; }
     .f20 { opacity: 1; }

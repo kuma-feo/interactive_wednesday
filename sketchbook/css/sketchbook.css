@@ -1,12 +1,15 @@
-
+.container {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    background-color: rgb(154, 154, 158, 0.25);
+    backdrop-filter: blur(10px);
+}
 
 .sketch {
     display: flex;
     flex-direction: column;
     flex-wrap: nowrap;
     align-items:normal;
-    background-color: #1F2937;
-    color: #9CA3AF;
+    color: #464649;
     text-decoration: none;
     text-transform: capitalize;
     padding: 16px;
@@ -16,7 +19,8 @@
 }
 
 .sketch:hover {
-    background-color: #111827;
+    background-color: rgba(61, 61, 65, 0.25);
+    backdrop-filter: blur(10px);
     color: #D1D5DB;
     transform: translateY(-2px);
 }
